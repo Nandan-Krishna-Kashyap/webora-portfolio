@@ -44,3 +44,10 @@ body{background:var(--paper);color:var(--ink)}
 .menu-toggle{border-color:#3b443c}.menu-toggle span{background:var(--ink)}
 .demo-site{background:#0b0d0c;color:#f4f7f3}.demo-nav{border-color:#2a302b}.demo-content>span,.demo-columns b{color:var(--accent)}.demo-content>p,.demo-columns p{color:#aab3aa}.demo-columns article{border-color:#303731}.demo-hero a{background:var(--accent);color:#10130d}.demo-footer{background:#050706}
 @media(max-width:620px){.site-nav{background:#101411;border-color:#2a302b}.site-nav>a:not(.nav-cta){border-color:#292f2a}.hero{min-height:610px}.contact-form{min-width:0}.footer-links{flex-wrap:wrap}}
+
+/* Keep service descriptions in the text column at narrow viewport widths. */
+.service-list article{grid-template-columns:30px minmax(0,1fr) 20px;grid-template-rows:auto auto}
+.service-list h3{grid-column:2;grid-row:1}
+.service-list p{grid-column:2;grid-row:2}
+.service-list b{grid-column:3;grid-row:1 / span 2}
+@media(max-width:620px){.service-list article{grid-template-columns:24px minmax(0,1fr) 15px}}
